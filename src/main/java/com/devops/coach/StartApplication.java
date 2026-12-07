@@ -12,8 +12,8 @@ public class StartApplication {
 
     @GetMapping("/")
     public String index(final Model model) {
-        model.addAttribute("title", "Welcome folks..We are learning Kubernete Deployment using Helm, Jenkins Pipeline Today's date is July 26th, 2026");
-        model.addAttribute("msg", "Hello All..We are deploying springboot Microservice App into EKS cluster using Helm + Jenkins Pipeline!!!!");
+        model.addAttribute("title", "Welcome folks..We are learning Kubernete Deployment using Helm,2026");
+        model.addAttribute("msg", "Hello All..We are deploying springboot Microservice App into EKS cluster using Helm");
         return "index";
     }
 
